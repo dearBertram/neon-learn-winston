@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+html, body, #root {
+  height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #ffffff;
+  overflow: hidden;
+  overscroll-behavior-y: contain;
+}
