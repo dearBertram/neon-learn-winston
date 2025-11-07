@@ -14,3 +14,19 @@ body {
   overflow: hidden;
   overscroll-behavior-y: contain;
 }
+
+@theme {
+  --color-blue-500: #0a0223;    /* background blue */
+  --color-blue-100: #120736;    /* accent blue */
+  --color-blue-400: #271B4D;    /* highlight blue */
+  --color-gray-500: #ADA7A7;    /* text */
+  --color-pink-100: #F20089;
+  --color-green-100: #48FF00;
+}
+
+/*
+  --color-neon-blue-accent: #150B35;
+  --color-neon-grey-light: #EBEAEA;
+  --color-neon-grey-dark: #6b5f5f;
+  --color-neon-purple: #C703D0;
+*/
